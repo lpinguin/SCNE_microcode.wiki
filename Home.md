@@ -15,28 +15,28 @@ Révision:
 ## Eclaté du code source:
 	
 ### Librairy
-> * LiquidCrystal.h
+> * `LiquidCrystal.h`
 
 ### INSTANTIATION
-> *.begin()
-> *.setCursor()
-> *.print()
+> *`lcd.begin()`
+> *`lcd.setCursor()`
+> *`lcd.print()`
 
 ### FUNCTIONS USED:
-> * infoHardware
-> * printResultat
-> * digitalWrite
-> * delayMicroseconds
+> * `infoHardware`
+> * `printResultat`
+> * `digitalWrite`
+> * `delayMicroseconds`
 
 
 
 ### VARIABLES USED:
-> * lcd
-> * trig
-> * echo
-> * lecture_echo
-> * mesure
-> * m3
+> * `lcd`
+> * `trig`
+> * `echo`
+> * `lecture_echo`
+> * `mesure`
+> * `m3`
 
 ### CONDICTIONS 
 
