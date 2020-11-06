@@ -1,13 +1,9 @@
 # sonde niveau citerne eau
-Firmeware version:1.3 
-Licence:
-
-Révision:
-20201031: Ajoute du voltmetre. 
-20201030: revision du code. Adaptation du template, 
+Firmeware version: en developpement.
+Licence: GPL-3.0 License
 
 ## Arduino IDE
-	HARDWARE TARGET: arduino UNO
+	HARDWARE TARGET: ATMega 328
 	IDE: Arduino IDE.
 
 	
@@ -24,8 +20,12 @@ Révision:
 
 ### FUNCTIONS USED:
 > * `infoHardware`
-> * `printResultat`
-> * `digitalWrite`
+> * `mesureVolume()`
+> * `printVolume()`
+> * `mesureTension()`
+> * `printTension()`
+> * `mesureTemp()`
+> * `printTemp()`
 > * `delayMicroseconds`
 
 
